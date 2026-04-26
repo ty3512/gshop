@@ -1,8 +1,18 @@
-import Vue from 'vue'
-import App from './App.vue'
+// 入口js文件
 
-Vue.config.productionTip = false
+import Vue from "vue";
 
+// 引入App组件
+import App from "./App.vue";
+// 引入路由
+import router from "./router";
+
+// 关闭生产提示
+Vue.config.productionTip = false;
+
+/* eslint-disable no-new */
 new Vue({
-  render: h => h(App),
-}).$mount('#app')
+  el: "#app",
+  router, // 挂载路由
+  render: (h) => h(App),
+});
